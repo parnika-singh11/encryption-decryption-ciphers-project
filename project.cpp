@@ -682,7 +682,7 @@ int main(){
     
     //Heading
     std::cout << "********************************************\n";
-    std:: cout << "PJ&PUR'S ENCRYPTION & DECRYPTION STATION :o\n";
+    std:: cout << "ENCRYPTION & DECRYPTION STATION :o\n";
     std:: cout << "********************************************\n";
 
     //Menu items in an array; makes the program easier to understand
@@ -720,4 +720,5 @@ int main(){
             std:: cout << "Invalid choice.\n";
         }
     }
+
 }
